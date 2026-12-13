@@ -196,22 +196,42 @@ I'm a software engineer from Barcelona. Most of my time goes into [Nexow Studio]
 | [**linkedin-spider**](https://github.com/alexcolls/linkedin-spider) | Large-scale LinkedIn profile collection via Google Search                        | `Python`     |
 
 <!-- ============================================================= -->
-<!--  RECENT APPS                                                  -->
+<!--  APPS                                                         -->
 <!-- ============================================================= -->
 
-## 🚀 Recent Apps
+## 🚀 Apps
 
-| App                                                          | Description                                                                              |
-| :----------------------------------------------------------- | :--------------------------------------------------------------------------------------- |
-| [**aurea.gg**](https://aurea.gg)                             | Strava for gamers — unified identity, match tracking, and a social feed across platforms |
-| [**nexow.ai**](https://nexow.ai)                             | Describe an idea and get a working widget on a canvas you edit by conversation           |
-| [**kwami.io**](https://kwami.io)                             | 3D AI companions with voice, memory, and customizable avatars                            |
-| [**dna-seed.xyz**](https://www.dna-seed.xyz)                 | Exchange a unique DNA signature in person and follow it as it spreads worldwide          |
-| [**oriane.xyz**](https://oriane.xyz)                         | AI video intelligence — search TikTok, Instagram, and YouTube at the frame level         |
-| [**gfal.com**](https://gfal.com)                             | Games for a Living — Web3 gaming platform, identity, wallet, and marketplace             |
-| [**beenzer.app**](https://beenzer.app)                       | Location-based social app on Solana where every post is an NFT you own                   |
-| [**defuzefamily.io**](https://defuzefamily.io)               | AI-guided co-parenting: shared calendars, expenses, and moderated communication          |
-| [**theloopway.com**](https://theloopway.com)                 | Peptide and longevity platform — library, research, stacks, supplements, and a e-commerce|
+Everything we've shipped at [Nexow Studio](https://nexow.studio/portfolio).
+
+**Our apps**
+
+| App                                                                 | What it is                                                                         |
+| :------------------------------------------------------------------ | :--------------------------------------------------------------------------------- |
+| [**X by Nexow**](https://x.nexow.ai)                                | Describe what you need and it builds it as live widgets, on the web and your phone |
+| [**Kwami**](https://kwami.io)                                       | 3D AI companions with real-time voice and memory, plus mail, calendar and wallet   |
+| [**Beenzer**](https://beenzer.xyz)                                  | Photos and videos pinned to places, with optional Solana NFT minting               |
+| [**Solucky**](https://solucky.me)                                   | Lottery games on Solana with daily and hourly draws                                |
+| [**Darwin Agents**](https://darwinagents.com)                       | Self-modifying AI agents with their own wallets, compute and evolutionary fitness  |
+| [**Mini Miner**](https://miniminer.cloud)                           | Solo Bitcoin mining from the browser, on the live network                          |
+| [**DNA Seed**](https://apps.apple.com/app/dna-seed/id6784309398)    | A face-to-face game where you swap digital DNA over QR codes and Bluetooth         |
+| [**Beenzycling**](https://beenzycling.com)                          | Draw Strava art on a smart trainer or on real roads                                |
+| [**Kalipso**](https://kalipso.sh)                                   | A multi-agent IDE for the terminal                                                 |
+| [**LinkedIn Spider**](https://linkedin-spider.com)                  | Find jobs, tailor your CV and apply from the terminal, with a confirm before sending |
+| [**Lausanne Darts**](https://lausanne-darts.ch)                     | Darts equipment hire and tournaments in Lausanne                                   |
+| [**VP Prog**](https://vp-prog.ch)                                   | Custom internal tools for small businesses in French-speaking Switzerland          |
+
+**Client work**
+
+| App                                                                 | What it is                                                                         |
+| :------------------------------------------------------------------ | :--------------------------------------------------------------------------------- |
+| [**LexDictum**](https://lexdictum.es)                               | Reads case files and drafts filings for criminal defence lawyers in Spain          |
+| [**Aurea**](https://aurea.gg)                                       | A social platform for gamers that tracks your matches automatically                |
+| [**Soma**](https://somarecovery.app)                                | An educational companion for abstinence and recovery                               |
+| [**Oriane**](https://www.oriane.xyz)                                | A search engine and API for social media video                                     |
+| [**Defuze Family**](https://defuzefamily.io)                        | AI-supported co-parenting                                                          |
+| [**The Loop Way**](https://theloopway.com)                          | A personal peptide guide with plans, education and coaching                        |
+| [**Metropolis**](https://metropolisworld.io)                        | A virtual city of AI citizens with gamified commerce and collectibles              |
+| [**GFAL**](https://gfal.com)                                        | Games for a Living, the studio behind the match-3 game Diamond Jewels              |
 
 <!-- ============================================================= -->
 <!--  GITHUB STATS                                                 -->
