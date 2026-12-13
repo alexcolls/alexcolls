@@ -60,6 +60,11 @@ Software engineer, systems architect, and **CTO**. After a decade in **quantitat
 ![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
 ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
 ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
+![Lua](https://img.shields.io/badge/Lua-2C2D72?style=for-the-badge&logo=lua&logoColor=white)
+![Mojo](https://img.shields.io/badge/Mojo-FF4F00?style=for-the-badge)
+![Solidity](https://img.shields.io/badge/Solidity-363636?style=for-the-badge&logo=solidity&logoColor=white)
+![WebAssembly](https://img.shields.io/badge/WebAssembly-654FF0?style=for-the-badge&logo=webassembly&logoColor=white)
 
 **AI & Data**
 
@@ -75,6 +80,16 @@ Software engineer, systems architect, and **CTO**. After a decade in **quantitat
 ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
 ![Apache Spark](https://img.shields.io/badge/Apache_Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white)
 
+**AI & LLMs**
+
+![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white)
+![Anthropic](https://img.shields.io/badge/Anthropic-191919?style=for-the-badge&logo=anthropic&logoColor=white)
+![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge)
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langgraph&logoColor=white)
+![LiteLLM](https://img.shields.io/badge/LiteLLM-0F172A?style=for-the-badge)
+![LiveKit](https://img.shields.io/badge/LiveKit-1F1F1F?style=for-the-badge&logo=livekit&logoColor=white)
+![ElevenLabs](https://img.shields.io/badge/ElevenLabs-000000?style=for-the-badge&logo=elevenlabs&logoColor=white)
+
 **Backend & APIs**
 
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
@@ -88,6 +103,9 @@ Software engineer, systems architect, and **CTO**. After a decade in **quantitat
 ![Actix](https://img.shields.io/badge/Actix-000000?style=for-the-badge&logo=actix&logoColor=white)
 ![Tokio](https://img.shields.io/badge/Tokio-172B4D?style=for-the-badge&logo=tokio&logoColor=white)
 ![Rocket](https://img.shields.io/badge/Rocket-D33847?style=for-the-badge&logo=rocket&logoColor=white)
+![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white)
+![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge)
 
 **Frontend**
 
@@ -96,6 +114,20 @@ Software engineer, systems architect, and **CTO**. After a decade in **quantitat
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
 ![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
 ![Astro](https://img.shields.io/badge/Astro-BC52EE?style=for-the-badge&logo=astro&logoColor=white)
+![Svelte](https://img.shields.io/badge/Svelte-FF3E00?style=for-the-badge&logo=svelte&logoColor=white)
+![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+![Three.js](https://img.shields.io/badge/Three.js-000000?style=for-the-badge&logo=threedotjs&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
+
+**Mobile & Desktop**
+
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
+![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Expo](https://img.shields.io/badge/Expo-000020?style=for-the-badge&logo=expo&logoColor=white)
+![Tauri](https://img.shields.io/badge/Tauri-24C8D8?style=for-the-badge&logo=tauri&logoColor=white)
+![Qt](https://img.shields.io/badge/Qt-41CD52?style=for-the-badge&logo=qt&logoColor=white)
+![Ratatui](https://img.shields.io/badge/Ratatui-000000?style=for-the-badge&logo=ratatui&logoColor=white)
 
 **Streaming & Messaging**
 
@@ -134,6 +166,9 @@ Software engineer, systems architect, and **CTO**. After a decade in **quantitat
 ![GCP](https://img.shields.io/badge/GCP-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
 ![Azure](https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyBmaWxsPSIjZmZmZmZmIiByb2xlPSJpbWciIHZpZXdCb3g9IjAgMCAyNCAyNCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cGF0aCBkPSJNMjIuMzc5IDIzLjM0M2ExLjYyIDEuNjIgMCAwIDAgMS41MzYtMi4xNHYuMDAyTDE3LjM1IDEuNzZBMS42MiAxLjYyIDAgMCAwIDE1LjgxNi42NTdIOC4xODRBMS42MiAxLjYyIDAgMCAwIDYuNjUgMS43NkwuMDg2IDIxLjIwNGExLjYyIDEuNjIgMCAwIDAgMS41MzYgMi4xMzloNC43NDFhMS42MiAxLjYyIDAgMCAwIDEuNTM1LTEuMTAzbC45NzctMi44OTIgNC45NDcgMy42NzVjLjI4LjIwOC42MTguMzIuOTY2LjMybS0zLjA4NC0xMi41MzEgMy42MjQgMTAuNzM5YS41NC41NCAwIDAgMS0uNTEuNzEzdi0uMDAxaC0uMDNhLjU0LjU0IDAgMCAxLS4zMjItLjEwNmwtOS4yODctNi45aDQuODUzbTYuMzEzIDcuMDA2Yy4xMTYtLjMyNi4xMy0uNjk0LjAwNy0xLjA1OEw5Ljc5IDEuNzZhMS43MjIgMS43MjIgMCAwIDAtLjAwNy0uMDJoNi4wMzRhLjU0LjU0IDAgMCAxIC41MTIuMzY2bDYuNTYyIDE5LjQ0NWEuNTQuNTQgMCAwIDEtLjMzOC42ODQiLz48L3N2Zz4%3D)
 ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)
+![Cloudflare Workers](https://img.shields.io/badge/Cloudflare_Workers-F38020?style=for-the-badge&logo=cloudflareworkers&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
+![AWS Lambda](https://img.shields.io/badge/AWS_Lambda-FF9900?style=for-the-badge)
 
 **Web3**
 
@@ -141,7 +176,6 @@ Software engineer, systems architect, and **CTO**. After a decade in **quantitat
 ![Ethereum](https://img.shields.io/badge/Ethereum-3C3C3D?style=for-the-badge&logo=ethereum&logoColor=white)
 ![Solana](https://img.shields.io/badge/Solana-9945FF?style=for-the-badge&logo=solana&logoColor=white)
 ![Anchor](https://img.shields.io/badge/Anchor-000000?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyBmaWxsPSIjZmZmIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iI2ZmZiIgZD0iTTIzLjIxIDguMTdTMjIuMjEgNy42OSAyMS4xNiA4Yy0uNzgyLjIzLTEuNjQuODI0LTIuMTIgMi4wNmMtLjkzOSAyLjM2LS4xMjYgNi40OC0uNDQ0IDYuNDhzLTEuMzItMy44LTIuNjYtNy43NWMtMS4zNC0zLjk1LTIuNS04LjA2LTQuNTktNy43M2MtMS44NS4yOTMtMS4yOCA0Ljk4LS41NTMgOS4zNmMuNjU4IDMuOTggMS40MiA3LjcuOTg0IDcuN2MtLjc3Ny0zLjMzLTEwLjk5LTUuOTQtMTAuNTdjLTIuNjEuNDE2Ljc1IDEyLjUzLjA0NiAxMi41NWMtLjU4MS4wMi0yLjAxLTcuMzctNC4xMi03LjAzYy0xLjYuMjU3LS4xNzUgNi4wMS0uMTA5IDcuNjFjLjE2LjQuMTQxIDEuMTYtLjQ2MSAxLjE2SDB2MS4xMmgxLjk2Yy40MDItLjIuNzItLjE3NC44OC0uNTdjLjU0NC0xLjM0LS44ODQtNy4wNC0uNTUtNy4wOGMuMjMtLjI4LjczIDEuNzEgMS40MiAzLjY3Yy42OSAxLjk2IDEuMzggNCAyLjcgNGMyLjgzIDAtLjA1Ny0xMS4xMi41MDQtMTEuMTJjLjI5NyAwIDEuMTEgMi4yNiAyIDQuNzRjMS4wOSAzLjAzIDIuNDIgNi4zOSA0LjAyIDYuMzljMS45MSAwIDEuMjktNC4zNC42OTgtOC40OWMtLjUxMy0zLjYtMS4xMS02Ljk4LS43OTMtNi45OGMuNzIxIDAgMy40NSAxNS40NyA2LjcyIDE1LjQ3YzEuNjQgMCAxLjY2LTMuMjMgMS42Ni02LjcyYzAtMi40NS0uMjA0LTQuNjggMS4zMy01LjIyYy43My0uMjU0IDEuNDcuMTk4IDEuNDcuMTk4WiIvPjwvc3ZnPg%3D%3D)
-![Solidity](https://img.shields.io/badge/Solidity-363636?style=for-the-badge&logo=solidity&logoColor=white)
 ![Web3.js](https://img.shields.io/badge/Web3.js-F16822?style=for-the-badge&logo=web3dotjs&logoColor=white)
 ![Chainlink](https://img.shields.io/badge/Chainlink-375BD2?style=for-the-badge&logo=chainlink&logoColor=white)
 ![IPFS](https://img.shields.io/badge/IPFS-65C2CB?style=for-the-badge&logo=ipfs&logoColor=white)
