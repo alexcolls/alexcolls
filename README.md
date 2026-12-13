@@ -240,6 +240,7 @@ Everything I've shipped, most of it at [Nexow Studio](https://nexow.studio/portf
 | :-------------------------------------------------------------------------- | :--------------------------------------------------------------------------- |
 | [**claudia**](https://github.com/alexcolls/claudia)                         | Run a fleet of Claude Code agents in the cloud from one web control plane    |
 | [**kalipso**](https://github.com/alexcolls/kalipso)                         | Agentic terminal IDE built on WezTerm and Ratatui                            |
+| [**rust-low-latency**](https://github.com/alexcolls/rust-low-latency)       | Agent skill for low-latency Rust: allocation-free hot paths, SPSC queues, mmap time series |
 | [**darwin-agents**](https://github.com/darwin-agents/darwin-agents)         | Self-modifying AI agents with wallets, isolated compute and fitness          |
 | [**kwami**](https://github.com/kwami-labs/kwami)                            | Library for 3D AI companions with visuals, audio and speech                  |
 | [**docai**](https://github.com/alexcolls/docai)                             | Extracts and structures data from documents and images with vision models    |

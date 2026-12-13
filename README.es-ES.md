@@ -240,6 +240,7 @@ Todo lo que he lanzado, la mayoría en [Nexow Studio](https://nexow.studio/portf
 | :-------------------------------------------------------------------------- | :--------------------------------------------------------------------------- |
 | [**claudia**](https://github.com/alexcolls/claudia)                         | Gestiona una flota de agentes de Claude Code en la nube desde un único panel web |
 | [**kalipso**](https://github.com/alexcolls/kalipso)                         | IDE agéntico para la terminal construido sobre WezTerm y Ratatui             |
+| [**rust-low-latency**](https://github.com/alexcolls/rust-low-latency)       | Skill para agentes de Rust de baja latencia: hot paths sin asignaciones, colas SPSC, series temporales con mmap |
 | [**darwin-agents**](https://github.com/darwin-agents/darwin-agents)         | Agentes de IA auto-modificables con wallets, cómputo aislado y fitness       |
 | [**kwami**](https://github.com/kwami-labs/kwami)                            | Librería de compañeros de IA en 3D con imagen, audio y voz                   |
 | [**docai**](https://github.com/alexcolls/docai)                             | Extrae y estructura datos de documentos e imágenes con modelos de visión     |
