@@ -9,10 +9,6 @@
 <h1 align="center">Hi, I'm Alex 👋</h1>
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=900&color=00CC00&center=true&vCenter=true&width=760&height=45&lines=Software+Engineer+%26+Systems+Architect;CTO+%26+Quantitative+Trader;AI+%2F+ML+%26+Data+Science+Engineer;Web3+Developer+%E2%80%94+Solana%2C+Ethereum+%26+Bitcoin;Security+Researcher" alt="What I do" />
-</div>
-
-<div align="center">
   <img src="https://img.shields.io/badge/Based_in-Barcelona-00cc00?style=flat-square&labelColor=0d1117" alt="Based in Barcelona" />
   <a href="https://github.com/alexcolls?tab=followers"><img src="https://img.shields.io/github/followers/alexcolls?label=Followers&style=flat-square&color=00cc00&labelColor=0d1117&logo=github" alt="Followers" /></a>
   <a href="https://github.com/alexcolls?tab=repositories"><img src="https://img.shields.io/github/stars/alexcolls?label=Stars&style=flat-square&color=00cc00&labelColor=0d1117&logo=github" alt="Total stars" /></a>
