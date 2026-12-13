@@ -186,7 +186,7 @@ Software engineer, systems architect, and **CTO**. After a decade in **quantitat
 
 ## 🚀 Apps
 
-Everything I've shipped at [Nexow Studio](https://nexow.studio/portfolio).
+Everything I've shipped, most of it at [Nexow Studio](https://nexow.studio/portfolio).
 
 **My apps**
 
@@ -215,6 +215,7 @@ Everything I've shipped at [Nexow Studio](https://nexow.studio/portfolio).
 | [**The Loop Way**](https://theloopway.com)                          | A personal peptide guide with plans, education and coaching                        |
 | [**Metropolis**](https://metropolisworld.io)                        | A virtual city of AI citizens with gamified commerce and collectibles              |
 | [**GFAL**](https://gfal.com)                                        | Games for a Living, the studio behind the match-3 game Diamond Jewels              |
+| [**INNOCV**](https://innocv.com)                                    | One year as a senior developer, working across several of their projects           |
 
 <!-- ============================================================= -->
 <!--  OPEN SOURCE                                                  -->
