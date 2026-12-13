@@ -181,21 +181,6 @@ I'm a software engineer from Barcelona. Most of my time goes into [Nexow Studio]
 ![IPFS](https://img.shields.io/badge/IPFS-65C2CB?style=for-the-badge&logo=ipfs&logoColor=white)
 
 <!-- ============================================================= -->
-<!--  FEATURED PROJECTS                                            -->
-<!-- ============================================================= -->
-
-## ✨ Open Source Projects
-
-| Project                                                             | Description                                                                      | Tech         |
-| :------------------------------------------------------------------ | :------------------------------------------------------------------------------- | :----------- |
-| [**darwin-agents**](https://github.com/alexcolls/darwin-agents)     | Self-modifying AI agents with programmable wallets & evolutionary fitness        | `Python`     |
-| [**kwami**](https://github.com/alexcolls/kwami)                     | 3D interactive AI companion library — visual, audio & speech-enabled AI entities | `TypeScript` |
-| [**z-trading**](https://github.com/alexcolls/z-trading)             | High-frequency trading framework with 300+ strategies across multiple venues     | `C`          |
-| [**rex-ai**](https://github.com/alexcolls/rex-ai)                   | Quantitative FX trading model using RNNs, LSTMs & Transformers                   | `Jupyter`    |
-| [**websec**](https://github.com/alexcolls/websec)                   | Web security & pentesting toolkit                                                | `Python`     |
-| [**linkedin-spider**](https://github.com/alexcolls/linkedin-spider) | Large-scale LinkedIn profile collection via Google Search                        | `Python`     |
-
-<!-- ============================================================= -->
 <!--  APPS                                                         -->
 <!-- ============================================================= -->
 
@@ -232,6 +217,75 @@ Everything we've shipped at [Nexow Studio](https://nexow.studio/portfolio).
 | [**The Loop Way**](https://theloopway.com)                          | A personal peptide guide with plans, education and coaching                        |
 | [**Metropolis**](https://metropolisworld.io)                        | A virtual city of AI citizens with gamified commerce and collectibles              |
 | [**GFAL**](https://gfal.com)                                        | Games for a Living, the studio behind the match-3 game Diamond Jewels              |
+
+<!-- ============================================================= -->
+<!--  OPEN SOURCE                                                  -->
+<!-- ============================================================= -->
+
+## ✨ Open Source
+
+**Trading & quant**
+
+| Project                                                                     | What it is                                                                   |
+| :-------------------------------------------------------------------------- | :--------------------------------------------------------------------------- |
+| [**nexow**](https://github.com/alexcolls/nexow)                             | Low-latency trading engine in Rust with a Python API for bots and backtests  |
+| [**quantika**](https://github.com/alexcolls/quantika)                       | Local-first platform for building and testing trading algorithms and agents  |
+| [**z-trading**](https://github.com/alexcolls/z-trading)                     | Multi-venue trading framework in C with 300+ strategies                      |
+| [**rex-ai**](https://github.com/alexcolls/rex-ai)                           | FX trading model using RNNs, LSTMs and Transformers                          |
+| [**options-ztrading**](https://github.com/alexcolls/options-ztrading)       | Terminal tool for pulling options data from Polygon.io                       |
+| [**risk-manager**](https://github.com/alexcolls/risk-manager)               | Bayesian risk manager for a multi-asset trading team or algo portfolio       |
+
+**AI & agents**
+
+| Project                                                                     | What it is                                                                   |
+| :-------------------------------------------------------------------------- | :--------------------------------------------------------------------------- |
+| [**claudia**](https://github.com/alexcolls/claudia)                         | Run a fleet of Claude Code agents in the cloud from one web control plane    |
+| [**kalipso**](https://github.com/alexcolls/kalipso)                         | Agentic terminal IDE built on WezTerm and Ratatui                            |
+| [**darwin-agents**](https://github.com/darwin-agents/darwin-agents)         | Self-modifying AI agents with wallets, isolated compute and fitness          |
+| [**kwami**](https://github.com/kwami-labs/kwami)                            | Library for 3D AI companions with visuals, audio and speech                  |
+| [**docai**](https://github.com/alexcolls/docai)                             | Extracts and structures data from documents and images with vision models    |
+| [**social-factory**](https://github.com/alexcolls/social-factory)           | A phone farm where agents create and manage social content                   |
+| [**.agents**](https://github.com/alexcolls/.agents)                         | Reposts videos shared in WhatsApp groups to your social accounts             |
+| [**solucky-bots**](https://github.com/solucky-games/solucky-bots)           | Launch bots that play Solucky with several wallets and risk profiles         |
+
+**CLI & automation**
+
+| Project                                                                     | What it is                                                                   |
+| :-------------------------------------------------------------------------- | :--------------------------------------------------------------------------- |
+| [**linkedin-spider**](https://github.com/alexcolls/linkedin-spider)         | Job search, CV tailoring and applications from the terminal                  |
+| [**linkedin-cv**](https://github.com/alexcolls/linkedin-cv)                 | Turns a LinkedIn profile into a PDF CV                                       |
+| [**whatsapp-cli**](https://github.com/alexcolls/whatsapp-cli)               | Automates WhatsApp Web with Playwright, as a CLI or a Python module          |
+| [**gmail-cli**](https://github.com/alexcolls/gmail-cli)                     | Create and manage Gmail accounts from the terminal                           |
+| [**instagram-cli**](https://github.com/alexcolls/instagram-cli)             | Create and manage Instagram accounts from the terminal                       |
+| [**git-eval**](https://github.com/alexcolls/git-eval)                       | Metrics and reports from a Git repository's full history                     |
+
+**Security**
+
+| Project                                                                     | What it is                                                                   |
+| :-------------------------------------------------------------------------- | :--------------------------------------------------------------------------- |
+| [**websec**](https://github.com/alexcolls/websec)                           | Web security and pentesting toolkit, from my UPC master's thesis             |
+| [**mint-it**](https://github.com/alexcolls/mint-it)                         | Stablecoin security research                                                 |
+| [**gps-cli**](https://github.com/alexcolls/gps-cli)                         | Track Linux, macOS, Windows, Android and iOS devices with several GPS providers |
+| [**email-cli**](https://github.com/alexcolls/email-cli)                     | Create and manage disposable email addresses                                 |
+| [**vpn-cli**](https://github.com/alexcolls/vpn-cli)                         | A CLI wrapper around ProtonVPN                                               |
+| [**ubuntu-diagnostic**](https://github.com/alexcolls/ubuntu-diagnostic)     | Finds and quarantines suspicious processes on Ubuntu                         |
+
+**Web & Web3 libraries**
+
+| Project                                                                     | What it is                                                                   |
+| :-------------------------------------------------------------------------- | :--------------------------------------------------------------------------- |
+| [**nuxt-ux**](https://github.com/alexcolls/nuxt-ux)                         | Nuxt module with reusable layout and UI components on Nuxt UI                |
+| [**nuxt-socket.io**](https://github.com/alexcolls/nuxt-socket.io)           | Socket.io module for Nuxt 3                                                  |
+| [**nuxt-solana**](https://github.com/alexcolls/nuxt-solana)                 | Solana wallet composables for Nuxt 3                                         |
+| [**nuxt-go**](https://github.com/alexcolls/nuxt-go)                         | Nuxt on the frontend with a Gin (Go) backend instead of Nitro                |
+| [**solucky**](https://github.com/solucky-games/solucky)                     | Solana games: the Solucky frontend and programs                              |
+| [**solana-nft-python**](https://github.com/alexcolls/solana-nft-python)     | Mint Solana NFTs from Arweave metadata with Python                           |
+
+**Setup**
+
+| Project                                                                     | What it is                                                                   |
+| :-------------------------------------------------------------------------- | :--------------------------------------------------------------------------- |
+| [**wezterm-config**](https://github.com/alexcolls/wezterm-config)           | My WezTerm configuration                                                     |
 
 <!-- ============================================================= -->
 <!--  GITHUB STATS                                                 -->
