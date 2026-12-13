@@ -30,20 +30,20 @@
 
 ## 🧭 About
 
-I'm a software engineer from Barcelona. Most of my time goes into [Nexow Studio](https://nexow.studio), a small remote studio I co-founded, where we build our own apps and software for other companies. I spent years trading before that, which is where I learned to care about latency and about code that keeps working when nobody is watching. I'm still learning every day, and I try to do as much of it in the open as I can.
+Software engineer, systems architect, and **CTO**. After a decade in **quantitative finance**, I now lead engineering at the intersection of **high-performance systems, AI, and Web3**. Obsessed with correctness, latency, and shipping things that hold up under real load, from trading engines to distributed AI infrastructure.
 
 <!-- ============================================================= -->
-<!--  EXPERIENCE                                                   -->
+<!--  WHAT I DO                                                    -->
 <!-- ============================================================= -->
 
-## 🧳 Experience
+## ⚡ What I Do
 
-- **[Nexow Studio](https://nexow.studio)**: co-founder and CTO. We build our own products and software for clients.
-- **[Aurea](https://aurea.gg)**: CTO of a social platform for gamers that tracks matches automatically.
-- **[Oriane](https://www.oriane.xyz)**: software architect, then CTO of an AI video search platform.
-- **[Games for a Living](https://gfal.com)**: Web3 work on smart contracts, the wallet and the marketplace.
-- **Trading**: spent years building and running trading strategies for FX, options and market making.
-- **Education**: MEng in Cybersecurity at UPC Barcelona, software engineering at Codeworks, AI at Le Wagon.
+- **Systems & Architecture** — high-performance distributed systems, real-time processing, and resilient infrastructure.
+- **Quantitative Trading** — 10+ years in electronic markets: HFT, market making, and automated options & equities strategies.
+- **AI & Data Science** — embeddings, vector search, semantic retrieval, and real-time streaming pipelines.
+- **Cloud & DevOps** — Kubernetes, GPU optimization, and scalable audio/video processing.
+- **Web3** — building on **Solana**, **Ethereum**, and **Bitcoin**.
+- **Security** — pentesting and secure-by-design engineering.
 
 <!-- ============================================================= -->
 <!--  TECH STACK                                                   -->
