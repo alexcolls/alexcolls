@@ -186,30 +186,28 @@ Software engineer, systems architect, and **CTO**. After a decade in **quantitat
 
 ## 🚀 Apps
 
-Everything we've shipped at [Nexow Studio](https://nexow.studio/portfolio).
+Everything I've shipped at [Nexow Studio](https://nexow.studio/portfolio).
 
-**Our apps**
+**My apps**
 
 | App                                                                 | What it is                                                                         |
 | :------------------------------------------------------------------ | :--------------------------------------------------------------------------------- |
 | [**X by Nexow**](https://x.nexow.ai)                                | Describe what you need and it builds it as live widgets, on the web and your phone |
 | [**Kwami**](https://kwami.io)                                       | 3D AI companions with real-time voice and memory, plus mail, calendar and wallet   |
-| [**Beenzer**](https://beenzer.xyz)                                  | Photos and videos pinned to places, with optional Solana NFT minting               |
-| [**Solucky**](https://solucky.me)                                   | Lottery games on Solana with daily and hourly draws                                |
+| [**LexDictum**](https://lexdictum.es)                               | Reads case files and drafts filings for criminal defence lawyers in Spain          |
 | [**Darwin Agents**](https://darwinagents.com)                       | Self-modifying AI agents with their own wallets, compute and evolutionary fitness  |
+| [**Solucky**](https://solucky.me)                                   | Lottery games on Solana with daily and hourly draws                                |
 | [**Mini Miner**](https://miniminer.cloud)                           | Solo Bitcoin mining from the browser, on the live network                          |
 | [**DNA Seed**](https://apps.apple.com/app/dna-seed/id6784309398)    | A face-to-face game where you swap digital DNA over QR codes and Bluetooth         |
+| [**Beenzer**](https://beenzer.xyz)                                  | Photos and videos pinned to places, with optional Solana NFT minting               |
 | [**Beenzycling**](https://beenzycling.com)                          | Draw Strava art on a smart trainer or on real roads                                |
 | [**Kalipso**](https://kalipso.sh)                                   | A multi-agent IDE for the terminal                                                 |
 | [**LinkedIn Spider**](https://linkedin-spider.com)                  | Find jobs, tailor your CV and apply from the terminal, with a confirm before sending |
-| [**Lausanne Darts**](https://lausanne-darts.ch)                     | Darts equipment hire and tournaments in Lausanne                                   |
-| [**VP Prog**](https://vp-prog.ch)                                   | Custom internal tools for small businesses in French-speaking Switzerland          |
 
 **Client work**
 
 | App                                                                 | What it is                                                                         |
 | :------------------------------------------------------------------ | :--------------------------------------------------------------------------------- |
-| [**LexDictum**](https://lexdictum.es)                               | Reads case files and drafts filings for criminal defence lawyers in Spain          |
 | [**Aurea**](https://aurea.gg)                                       | A social platform for gamers that tracks your matches automatically                |
 | [**Soma**](https://somarecovery.app)                                | An educational companion for abstinence and recovery                               |
 | [**Oriane**](https://www.oriane.xyz)                                | A search engine and API for social media video                                     |
