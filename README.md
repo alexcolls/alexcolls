@@ -95,6 +95,7 @@ Software engineer, systems architect, and **CTO**. After a decade in **quantitat
 ![OpenRouter](https://img.shields.io/badge/OpenRouter-6467F2?style=for-the-badge&logo=openrouter&logoColor=white)
 ![LiveKit](https://img.shields.io/badge/LiveKit-1F1F1F?style=for-the-badge&logo=livekit&logoColor=white)
 ![ElevenLabs](https://img.shields.io/badge/ElevenLabs-000000?style=for-the-badge&logo=elevenlabs&logoColor=white)
+![fal.ai](https://img.shields.io/badge/fal.ai-000000?style=for-the-badge)
 
 **Backend & APIs**
 
