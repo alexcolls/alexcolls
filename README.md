@@ -13,6 +13,7 @@
   <a href="https://github.com/alexcolls?tab=followers"><img src="https://img.shields.io/github/followers/alexcolls?label=Followers&style=flat-square&color=00cc00&labelColor=0d1117&logo=github" alt="Followers" /></a>
   <a href="https://github.com/alexcolls?tab=repositories"><img src="https://img.shields.io/github/stars/alexcolls?label=Stars&style=flat-square&color=00cc00&labelColor=0d1117&logo=github" alt="Total stars" /></a>
   <a href="https://linktr.ee/alexcolls"><img src="https://img.shields.io/badge/Let's_connect-Linktree-00cc00?style=flat-square&labelColor=0d1117&logo=linktree&logoColor=white" alt="Linktree" /></a>
+  <a href="./cv/alexcolls-resume-2026.pdf"><img src="https://img.shields.io/badge/Resume-CV_2026-00cc00?style=flat-square&labelColor=0d1117&logo=adobeacrobatreader&logoColor=white" alt="Resume" /></a>
 </div>
 
 <div align="center">
