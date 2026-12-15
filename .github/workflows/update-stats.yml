@@ -32,13 +32,13 @@ jobs:
           mkdir -p img/stats
 
           curl -fsSL -o img/stats/top-langs-light.svg \
-            "${STATS_HOST}/api/top-langs/?username=alexcolls&layout=compact&hide=${HIDE_LANGS}&langs_count=10&size_weight=0.3&count_weight=0.7&hide_border=true&card_width=450&role=OWNER,COLLABORATOR&theme=default&title_color=00ff00&text_color=24292f&icon_color=0366d6&bg_color=ffffff"
+            "${STATS_HOST}/api/top-langs/?username=alexcolls&exclude_repo=mars-weapons,mars-fisher&layout=compact&hide=${HIDE_LANGS}&langs_count=10&size_weight=0.3&count_weight=0.7&hide_border=true&card_width=450&role=OWNER,COLLABORATOR&theme=default&title_color=00ff00&text_color=24292f&icon_color=0366d6&bg_color=ffffff"
 
           curl -fsSL -o img/stats/stats-light.svg \
             "${STATS_HOST}/api?username=alexcolls&show_icons=true&line_height=28&hide_border=true&card_width=300&include_all_commits=true&role=OWNER,COLLABORATOR&exclude_repo=github-readme-stats&theme=default&title_color=00ff00&text_color=24292f&icon_color=79c0ff&bg_color=ffffff"
 
           curl -fsSL -o img/stats/top-langs-dark.svg \
-            "${STATS_HOST}/api/top-langs/?username=alexcolls&layout=compact&hide=${HIDE_LANGS}&langs_count=10&size_weight=0.3&count_weight=0.7&hide_border=true&role=OWNER,COLLABORATOR&card_width=450&bg_color=0d1117&title_color=00ff00&text_color=c9d1d9&icon_color=58a6ff&border_color=30363d"
+            "${STATS_HOST}/api/top-langs/?username=alexcolls&exclude_repo=mars-weapons,mars-fisher&layout=compact&hide=${HIDE_LANGS}&langs_count=10&size_weight=0.3&count_weight=0.7&hide_border=true&role=OWNER,COLLABORATOR&card_width=450&bg_color=0d1117&title_color=00ff00&text_color=c9d1d9&icon_color=58a6ff&border_color=30363d"
 
           curl -fsSL -o img/stats/stats-dark.svg \
             "${STATS_HOST}/api?username=alexcolls&show_icons=true&line_height=28&hide_border=true&card_width=300&include_all_commits=true&role=OWNER,COLLABORATOR&exclude_repo=github-readme-stats&bg_color=0d1117&title_color=00ff00&text_color=c9d1d9&icon_color=79c0ff&border_color=30363d"
