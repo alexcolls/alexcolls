@@ -223,6 +223,7 @@ Software engineer, systems architect, and **CTO**. After a decade in **quantitat
 ![Web3.js](https://img.shields.io/badge/Web3.js-F16822?style=for-the-badge&logo=web3dotjs&logoColor=white)
 ![Chainlink](https://img.shields.io/badge/Chainlink-375BD2?style=for-the-badge&logo=chainlink&logoColor=white)
 ![IPFS](https://img.shields.io/badge/IPFS-65C2CB?style=for-the-badge&logo=ipfs&logoColor=white)
+![Arweave](https://img.shields.io/badge/Arweave-222326?style=for-the-badge)
 
 <!-- ============================================================= -->
 <!--  APPS                                                         -->
