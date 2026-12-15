@@ -309,6 +309,8 @@ Everything I've shipped, most of it at [Nexow Studio](https://nexow.studio/portf
 | :-------------------------------------------------------------------------- | :--------------------------------------------------------------------------- |
 | [**websec**](https://github.com/alexcolls/websec)                           | Web security and pentesting toolkit, from my UPC master's thesis             |
 | [**mint-it**](https://github.com/alexcolls/mint-it)                         | Stablecoin security research                                                 |
+| [**mars-weapons**](https://github.com/alexcolls/mars-weapons)               | Pentesting toolkit: a collection of security research tools and scripts      |
+| [**mars-fisher**](https://github.com/alexcolls/mars-fisher)                 | Web security and reverse-engineering kit, from HTTP captures to OpenAPI specs |
 | [**gps-cli**](https://github.com/alexcolls/gps-cli)                         | Track Linux, macOS, Windows, Android and iOS devices with several GPS providers |
 | [**email-cli**](https://github.com/alexcolls/email-cli)                     | Create and manage disposable email addresses                                 |
 | [**vpn-cli**](https://github.com/alexcolls/vpn-cli)                         | A CLI wrapper around ProtonVPN                                               |
