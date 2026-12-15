@@ -248,6 +248,7 @@ Everything I've shipped, most of it at [Nexow Studio](https://nexow.studio/portf
 | [**Beenzer**](https://beenzer.xyz)                                  | Photos and videos pinned to places, with optional Solana NFT minting               |
 | [**Beenzycling**](https://beenzycling.com)                          | Draw Strava art on a smart trainer or on real roads                                |
 | [**Kalipso**](https://kalipso.sh)                                   | A multi-agent IDE for the terminal                                                 |
+| [**Quantika**](https://quantika.trade)                              | Local-first platform for building and testing trading algorithms and agents        |
 | [**LinkedIn Spider**](https://linkedin-spider.com)                  | Find jobs, tailor your CV and apply from the terminal, with a confirm before sending |
 
 **Client work**
