@@ -262,6 +262,8 @@ Everything I've shipped, most of it at [Nexow Studio](https://nexow.studio/portf
 | [**The Loop Way**](https://theloopway.com)                          | A personal peptide guide with plans, education and coaching                        |
 | [**Metropolis**](https://metropolisworld.io)                        | A virtual city of AI citizens with gamified commerce and collectibles              |
 | [**GFAL**](https://gfal.com)                                        | Games for a Living, the studio behind the match-3 game Diamond Jewels              |
+| [**Zorro**](https://zorro-project.com)                              | A C/C++ platform for algorithmic trading, backtesting and strategy research        |
+| [**Financial Hacker**](https://financial-hacker.com)                | A blog on algorithmic trading research and system development with Zorro           |
 | [**INNOCV**](https://innocv.com)                                    | One year as a senior developer, working across several of their projects           |
 
 <!-- ============================================================= -->
