@@ -278,6 +278,7 @@ Everything I've shipped, most of it at [Nexow Studio](https://nexow.studio/portf
 
 | Project                                                                     | What it is                                                                   |
 | :-------------------------------------------------------------------------- | :--------------------------------------------------------------------------- |
+| [**x by nexow**](https://github.com/nexow-ai/nexow)                         | Live widgets, whole dashboards and AI agents from one sentence, on a canvas that follows you from the browser to your desktop and your phone.  |
 | [**nexow**](https://github.com/alexcolls/nexow)                             | Low-latency trading engine in Rust with a Python API for bots and backtests  |
 | [**quantika**](https://github.com/alexcolls/quantika)                       | Local-first platform for building and testing trading algorithms and agents  |
 | [**z-trading**](https://github.com/alexcolls/z-trading)                     | Multi-venue trading framework in C with 300+ strategies                      |
